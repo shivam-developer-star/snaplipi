@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SnapLipi · Full page screenshot</title>
+<link rel="icon" href="icon32.png"><link rel="stylesheet" href="shot.css">
+<script defer src="capture.js"></script><script defer src="export.js"></script><script defer src="shot.js"></script>
+</head>
+<body>
+<header>
+ <div class="brand"><img width="33" height="33" alt="" src="icon48.png">SnapLipi</div>
+ <div class="doc"><h1 id="title">Capturing your page…</h1><div id="info" role="status">Keep the source tab open for a moment.</div></div>
+ <span class="local"><i data-icon="lock"></i> On this device</span>
+</header>
+<main id="loading"><div class="loader"></div><h2>Preparing your screenshot</h2><p id="progress">Connecting to the selected tab…</p></main>
+<main id="studio" hidden>
+ <section class="workspace">
+  <nav aria-label="Editing tools">
+   <div class="tools" id="tools">
+    <button data-tool="pan" title="Pan (V)"><i data-icon="hand"></i>Move</button>
+    <button data-tool="crop" title="Drag to crop (C)"><i data-icon="crop"></i>Crop</button>
+    <button data-tool="mask" title="Cover private information (R)"><i data-icon="mask"></i>Redact</button>
+    <button data-tool="arrow" title="Draw an arrow (A)"><i data-icon="arrow"></i>Arrow</button>
+    <button data-tool="box" title="Outline an area (B)"><i data-icon="box"></i>Box</button>
+    <button data-tool="label" title="Add a text label (T)"><i data-icon="text"></i>Text</button>
+    <label class="color" title="Annotation color"><input id="color" type="color" value="#ec4e36" aria-label="Annotation color"></label>
+   </div>
+   <div class="tools">
+    <button id="undo" title="Undo (Ctrl+Z)" aria-label="Undo"><i data-icon="undo"></i></button>
+    <button id="redo" title="Redo (Ctrl+Shift+Z)" aria-label="Redo"><i data-icon="redo"></i></button>
+    <select aria-label="Zoom" id="zoom"><option value="fit">Fit width</option><option value="page">Fit page</option><option value=".5">50%</option><option value="1">100%</option><option value="1.5">150%</option><option value="2">200%</option></select>
+   </div>
+  </nav>
+  <div id="desk" tabindex="0" aria-label="Screenshot editor">
+   <canvas id="photo" aria-label="Captured screenshot"></canvas>
+  </div>
+  <footer><span id="hint"></span><span id="size"></span></footer>
+ </section>
+ <aside>
+  <section id="pages" hidden><label for="part">Large capture</label><select id="part"></select><p>Each part has its own edits and downloads.</p></section>
+  <section>
+   <h2>Export screenshot</h2>
+   <p id="edits">Your original stays in this tab.</p>
+   <div class="row"><select id="format" aria-label="Download format"><option>PNG</option><option>JPG</option><option>PDF</option></select>
+    <button id="save" class="primary"><i data-icon="save"></i>Download</button></div>
+   <button id="copy" class="full"><i data-icon="copy"></i>Copy image</button>
+  </section>
+  <section>
+   <h2>Compare screenshots</h2>
+   <p>Find visual changes against a previous capture of the same size.</p>
+   <input id="reference" type="file" accept="image/png,image/jpeg,image/webp" hidden>
+   <button id="compare" class="full"><i data-icon="compare"></i>Choose previous image</button>
+   <div id="comparison" hidden>
+    <p id="difference" role="status"></p>
+    <label class="check"><input id="overlay" type="checkbox" checked>Highlight changes</label>
+    <p>Preview only. Exports keep your edits.</p>
+    <button id="clear" class="full">Clear comparison</button>
+   </div>
+  </section>
+  <section>
+   <h2>Report a bug</h2>
+   <p>Copy issue text for GitHub and attach your edited image separately.</p>
+   <label class="check"><input type="checkbox" id="details">Include page title and URL</label>
+   <p id="meta" hidden></p>
+   <button id="markdown" class="full"><i data-icon="code"></i>Copy issue template</button>
+   <button id="bug" class="full"><i data-icon="save"></i>Daydesk attachment</button>
+  </section>
+  <p class="fine">Review your export before sharing. Close this tab to discard the capture and edits.</p>
+ </aside>
+</main>
+<dialog id="textdialog"><form method="dialog"><h2>Add a label</h2><input type="text" id="labeltext" aria-label="Label text" placeholder="Describe this area" maxlength="100" autocomplete="off">
+ <div class="row"><button value="cancel">Cancel</button><button id="insert" value="add" class="primary">Add label</button></div></form></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

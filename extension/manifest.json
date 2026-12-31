@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "SnapLipi – Full Page Screenshot",
+  "short_name": "SnapLipi",
+  "version": "1.1.0",
+  "description": "Capture full pages, hide private details, compare screenshots and save PNG, JPG or PDF files locally in Chrome.",
+  "permissions": [
+    "activeTab",
+    "debugger",
+    "storage"
+  ],
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "action": {
+    "default_title": "Capture full page with SnapLipi"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+S"
+      }
+    }
+  }
+}
