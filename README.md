@@ -2,6 +2,8 @@
 
 Capture a full webpage in Chrome, mark the problem and send a reviewed screenshot to a teammate. No account or backend is needed. SnapLipi works independently of Daydesk.
 
+**Created and maintained by [Shivam Dutt](https://github.com/shivam-developer-star) (@shivam-developer-star)** · [Original repository](https://github.com/shivam-developer-star/snaplipi)
+
 ![SnapLipi with an annotated release checklist and a redacted contact](preview.png)
 
 ## Try it
@@ -44,8 +46,12 @@ Build a ZIP from the repository root with PowerShell. The ZIP name is retained f
 
 ```powershell
 New-Item -ItemType Directory -Force -Path .\dist | Out-Null
+python -B tests/check_license.py
+if ($LASTEXITCODE -ne 0) { throw 'License check failed' }
 Compress-Archive -Path .\extension\* -DestinationPath .\dist\Daydesk-Chrome.zip -Force
 ```
+
+The license check uses only the Python standard library. It verifies that the extension and repository include the same copyright and permission notices.
 
 The optional browser test uses Python 3.11+, Playwright, Pillow and pypdf. Install these in a development environment. The extension has no runtime dependencies.
 
@@ -61,4 +67,6 @@ For bug reports, include your browser version, viewport, zoom level, reproductio
 
 ## License
 
-[MIT](LICENSE)
+Copyright © 2026 Shivam Dutt (@shivam-developer-star).
+
+SnapLipi is distributed under the [MIT License](LICENSE). Keep the copyright and permission notices with copies or substantial portions of the software. The extension includes the [same license](extension/LICENSE.txt) for offline use. This notice covers the software and makes no claim to the content of captured pages.

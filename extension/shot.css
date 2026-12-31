@@ -1,3 +1,5 @@
+/* SPDX-FileCopyrightText: 2026 Shivam Dutt (@shivam-developer-star)
+ * SPDX-License-Identifier: MIT */
 *{box-sizing:border-box}
 :root{color-scheme:light;--ink:#192637;--muted:#59687c;--line:#dce3eb;--accent:#5141d7;--mint:#e0f8ee;--canvas:#e9edf3}
 body{margin:0;color:var(--ink);font:14px/1.5 'Segoe UI',system-ui,sans-serif;background:#fff}
@@ -43,6 +45,9 @@ aside section{padding:20px 0;border-bottom:1px solid var(--line)}
 input[type=checkbox]{width:16px;height:16px;accent-color:var(--accent);margin:0;flex-shrink:0}
 #difference{font-weight:650;color:#b12665}
 .fine{font-size:12px;margin-top:18px}
+.credits{font-size:12px;color:var(--muted);line-height:1.7;margin-top:14px;overflow-wrap:anywhere}
+.credits span{display:block;font-weight:600;color:var(--ink)}
+.credits a{color:var(--accent);text-underline-offset:3px}
 #loading{max-width:520px;margin:20vh auto;text-align:center;padding:24px}
 .loader{width:36px;height:36px;margin:0 auto 20px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--accent);animation:spin 1s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Shivam Dutt (@shivam-developer-star)
+// SPDX-License-Identifier: MIT
 'use strict';
 
 // All exports take the flattened editor canvas. Source pixels, drawing commands
