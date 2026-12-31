@@ -1,6 +1,6 @@
 # SnapLipi privacy notes
 
-SnapLipi 1.1.1 processes captures and comparisons locally. It has no analytics, advertising SDK, third-party server, content scripts or account login. The website being captured can still make its own network requests.
+SnapLipi 1.1.2 processes captures and comparisons locally. It has no analytics, advertising SDK, third-party server, content scripts or account login. The website being captured can still make its own network requests.
 
 ## Chrome permissions
 
@@ -16,4 +16,4 @@ PNG, JPG, PDF, copied images and Daydesk attachments use the edited screenshot. 
 
 The issue template and Daydesk JSON include the browser user agent and output dimensions. Including the page title and URL is off by default. If enabled, HTTP(S) query strings, credentials and URL fragments are omitted. The title and path may still contain private information. Check them and the visible screenshot before sharing.
 
-Maintained by [Shivam Dutt](https://github.com/shivam-developer-star) · [MIT License](LICENSE)
+Maintained by [@shivam-developer-star](https://github.com/shivam-developer-star) · [MIT License](LICENSE)

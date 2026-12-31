@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Shivam Dutt (@shivam-developer-star)
+# SPDX-FileCopyrightText: 2026 @shivam-developer-star
 # SPDX-License-Identifier: MIT
 """Check attribution in the unpacked extension and optional release ZIPs."""
 import json
@@ -7,7 +7,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-OWNER = 'Shivam Dutt (@shivam-developer-star)'
+OWNER = '@shivam-developer-star'
 LICENSE = (ROOT / 'LICENSE').read_text(encoding='utf-8')
 
 

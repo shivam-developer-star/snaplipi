@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "name": "SnapLipi – Full Page Screenshot",
   "short_name": "SnapLipi",
-  "version": "1.1.1",
-  "author": "Shivam Dutt (@shivam-developer-star)",
+  "version": "1.1.2",
+  "author": "@shivam-developer-star",
   "homepage_url": "https://github.com/shivam-developer-star/snaplipi",
   "description": "Capture full pages, hide private details, compare screenshots and save PNG, JPG or PDF files locally in Chrome.",
   "permissions": [

@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 Shivam Dutt (@shivam-developer-star)
+# SPDX-FileCopyrightText: 2026 @shivam-developer-star
 # SPDX-License-Identifier: MIT
 """Offline browser regression test. See README for development dependencies."""
 import base64
@@ -73,12 +73,12 @@ def verify(context, folder):
         editor.mouse.up()
 
     credits = editor.locator('.credits')
-    assert 'Shivam Dutt' in credits.inner_text()
+    assert credits.locator('span').inner_text() == 'SnapLipi © 2026'
     assert credits.get_by_text('@shivam-developer-star').get_attribute('href') == 'https://github.com/shivam-developer-star/snaplipi'
     with context.expect_page() as opened:
         credits.get_by_role('link', name='MIT license').click()
     license_page = opened.value
-    license_page.locator('body').get_by_text('Copyright (c) 2026 Shivam Dutt', exact=False).wait_for()
+    license_page.locator('body').get_by_text('Copyright (c) 2026 @shivam-developer-star', exact=False).wait_for()
     assert 'Permission is hereby granted' in license_page.locator('body').inner_text()
     license_page.close()
     editor.bring_to_front()

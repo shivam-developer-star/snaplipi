@@ -2,7 +2,7 @@
 
 Capture a full webpage in Chrome, mark the problem and send a reviewed screenshot to a teammate. No account or backend is needed. SnapLipi works independently of Daydesk.
 
-**Created and maintained by [Shivam Dutt](https://github.com/shivam-developer-star) (@shivam-developer-star)** · [Original repository](https://github.com/shivam-developer-star/snaplipi)
+**Created and maintained by [@shivam-developer-star](https://github.com/shivam-developer-star)** · [Original repository](https://github.com/shivam-developer-star/snaplipi)
 
 ![SnapLipi with an annotated release checklist and a redacted contact](preview.png)
 
@@ -67,6 +67,6 @@ For bug reports, include your browser version, viewport, zoom level, reproductio
 
 ## License
 
-Copyright © 2026 Shivam Dutt (@shivam-developer-star).
+Copyright © 2026 @shivam-developer-star.
 
 SnapLipi is distributed under the [MIT License](LICENSE). Keep the copyright and permission notices with copies or substantial portions of the software. The extension includes the [same license](extension/LICENSE.txt) for offline use. This notice covers the software and makes no claim to the content of captured pages.
